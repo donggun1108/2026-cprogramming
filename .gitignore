@@ -1,0 +1,11 @@
+# 빌드 결과
+auth_client
+auth_client.exe
+test_parser
+test_parser.exe
+*.o
+
+# 실행 중 생기는 파일 (세션 쿠키, 개인정보가 담긴 로그)
+inicis_cookies.txt
+auth_audit.log
+test_audit.tmp.log
